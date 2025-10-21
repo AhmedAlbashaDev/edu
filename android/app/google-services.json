@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "183308445728",
+    "project_id": "edu360-4c1c3",
+    "storage_bucket": "edu360-4c1c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:183308445728:android:fb3e6a5a4a92934b80b445",
+        "android_client_info": {
+          "package_name": "app.goatedu.www"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGpp5SF8Ma0qpDgpcGy0GNfi8RzBcbJpU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
